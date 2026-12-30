@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+*.pt
+*.pkl
+*.db
+results/grid/*
+!results/grid/hparams/
+results/circor/*
+!results/circor/hparams/
+!results/circor/summary.csv
+!results/circor/per_seed.csv
+analysis/*/runs/
+analysis/*/cache/
+analysis/mechanisms/out/stage1_logits/

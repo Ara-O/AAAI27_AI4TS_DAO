@@ -1,0 +1,14 @@
+{
+  "lr": 0.00010019457692365132,
+  "weight_decay": 0.0009797875892082844,
+  "conv_channels": 128,
+  "state_hidden": 64,
+  "beat_dim": 128,
+  "recording_hidden": 64,
+  "fc_hidden": 128,
+  "ratio": 8,
+  "dropout": 0.4560755089467958,
+  "retrain_lr": 0.0006046810374131006,
+  "retrain_wd": 2.541916996990449e-06,
+  "retrain_dropout": 0.4417442506338247
+}

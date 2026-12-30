@@ -1,0 +1,14 @@
+{
+  "lr": 0.00011848643365493263,
+  "weight_decay": 1.6262569557539316e-05,
+  "conv_channels": 512,
+  "segment_hidden": 1024,
+  "sequence_hidden": 512,
+  "fc_hidden": 512,
+  "kernel_size": 7,
+  "ratio": 4,
+  "dropout": 0.48208983752158713,
+  "retrain_lr": 0.0003209114687641741,
+  "retrain_wd": 0.0008750787991542571,
+  "retrain_dropout": 0.5902607685205452
+}

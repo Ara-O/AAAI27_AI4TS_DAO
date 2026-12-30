@@ -1,0 +1,1 @@
+Copied unmodified from https://github.com/am2234/parallel-hsmm-murmur (src/segmenter.py, src/neural_networks.py, viterbi_hmm.pyx, LICENSE.md) at commit 5f9d14ee7f9215bf8cf523341241ee9d79be79ae Wed Jul 31 17:24:24 2024 +0100
